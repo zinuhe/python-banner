@@ -9,7 +9,7 @@ description = "Full-screen big-letter terminal banner with an interactive menu: 
 readme = "README.md"
 license = "MIT"
 license-files = ["LICENSE"]
-requires-python = ">=3.11"
+requires-python = ">=3.14"
 dependencies = ["pyfiglet>=1.0"]
 keywords = ["banner", "terminal", "cli", "curses", "ascii-art", "pyfiglet"]
 classifiers = [
