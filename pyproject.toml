@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "python-banner"
+version = "0.1.0"
+description = "Full-screen big-letter terminal banner with an interactive menu: colors, font, size, brightness and blink."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.9"
+dependencies = ["pyfiglet>=1.0"]
+keywords = ["banner", "terminal", "cli", "curses", "ascii-art", "pyfiglet"]
+classifiers = [
+    "Environment :: Console :: Curses",
+    "Operating System :: MacOS",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.scripts]
+banner = "banner:main"
+
+[project.urls]
+Homepage = "https://github.com/zinuhe/python-banner"
+
+[tool.setuptools]
+py-modules = ["banner"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

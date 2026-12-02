@@ -1,12 +1,20 @@
 # python-banner
 
+[![CI](https://github.com/zinuhe/python-banner/actions/workflows/ci.yml/badge.svg)](https://github.com/zinuhe/python-banner/actions/workflows/ci.yml)
+
 Shows a message as a full-screen big-letter banner in the terminal. Pick the text, colors, font, size, brightness and blinking from an interactive menu, or pass everything as command-line flags.
 
-Requires Python 3.8+ and a terminal with curses support (macOS / Linux).
+Requires Python 3.9+ and a terminal with curses support (macOS / Linux).
 
 ## Install
 ```bash
 python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
+```
+
+## Install as a command
+```bash
+.venv/bin/pip install .
+.venv/bin/banner "HELLO"   # same as banner.py
 ```
 
 ## Usage
