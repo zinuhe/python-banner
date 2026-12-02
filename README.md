@@ -1,6 +1,8 @@
 # python-banner
 
-Shows a message as a full-screen big-letter banner in the terminal.
+Shows a message as a full-screen big-letter banner in the terminal. Pick the text, colors, font, size, brightness and blinking from an interactive menu, or pass everything as command-line flags.
+
+Requires Python 3.8+ and a terminal with curses support (macOS / Linux).
 
 ## Install
 ```bash
@@ -39,3 +41,6 @@ If the text doesn't fit, it is split into lines and smaller fonts are used.
 ```bash
 .venv/bin/pytest
 ```
+
+## License
+MIT, see [LICENSE](LICENSE).
