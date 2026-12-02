@@ -37,6 +37,43 @@ On a color field you can also type a name to search (e.g. `bri`, `cyan`); `Left/
 Banner: `q` / `Esc` quit (or go back to the menu), `Ctrl+C` quit.
 If the text doesn't fit, it is split into lines and smaller fonts are used.
 
+## Examples
+
+What the text looks like with the default font (`banner3`) at size `1x`. With `Size: Auto` (the default) the banner is enlarged to fill the screen.
+
+`banner.py "HELLO"`
+```
+##     ## ######## ##       ##        #######
+##     ## ##       ##       ##       ##     ##
+##     ## ##       ##       ##       ##     ##
+######### ######   ##       ##       ##     ##
+##     ## ##       ##       ##       ##     ##
+##     ## ##       ##       ##       ##     ##
+##     ## ######## ######## ########  #######
+```
+
+`banner.py "GAME OVER"`
+```
+ ######      ###    ##     ## ########     #######  ##     ## ######## ########
+##    ##    ## ##   ###   ### ##          ##     ## ##     ## ##       ##     ##
+##         ##   ##  #### #### ##          ##     ## ##     ## ##       ##     ##
+##   #### ##     ## ## ### ## ######      ##     ## ##     ## ######   ########
+##    ##  ######### ##     ## ##          ##     ##  ##   ##  ##       ##   ##
+##    ##  ##     ## ##     ## ##          ##     ##   ## ##   ##       ##    ##
+ ######   ##     ## ##     ## ########     #######     ###    ######## ##     ##
+```
+
+`banner.py "Welcome"`
+```
+##      ## ######## ##        ######   #######  ##     ## ########
+##  ##  ## ##       ##       ##    ## ##     ## ###   ### ##
+##  ##  ## ##       ##       ##       ##     ## #### #### ##
+##  ##  ## ######   ##       ##       ##     ## ## ### ## ######
+##  ##  ## ##       ##       ##       ##     ## ##     ## ##
+##  ##  ## ##       ##       ##    ## ##     ## ##     ## ##
+ ###  ###  ######## ########  ######   #######  ##     ## ########
+```
+
 ## Tests
 ```bash
 .venv/bin/pytest
