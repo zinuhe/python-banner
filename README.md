@@ -1,0 +1,41 @@
+# python-banner
+
+Shows a message as a full-screen big-letter banner in the terminal.
+
+## Install
+```bash
+python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
+```
+
+## Usage
+Run without arguments to open the interactive menu (defaults are preselected):
+```bash
+.venv/bin/python banner.py
+```
+
+Or pass everything on the command line (skips the menu):
+```bash
+.venv/bin/python banner.py "HELLO WORLD" --fg green --bg black --blink --blink-interval 0.3
+echo "text from stdin" | .venv/bin/python banner.py
+```
+
+| Option | Default | Description |
+|---|---|---|
+| `message` | menu / stdin | Banner text |
+| `--fg` | white | Font color (`black red green yellow blue magenta cyan white`, or `bright-*`) |
+| `--bg` | black | Background color |
+| `--font` | banner3 | pyfiglet font |
+| `--brightness` | normal | Font brightness: `dim`, `normal` or `bright` |
+| `--size` | auto | Size multiplier: `auto` fills the screen, or `1`-`6` |
+| `--blink` | off | Make the text blink |
+| `--blink-interval` | 0.5 | Seconds between toggles |
+
+Menu: `Up/Down` move, `Left/Right` change a value, `Enter` start, `Esc` quit.
+On a color field you can also type a name to search (e.g. `bri`, `cyan`); `Left/Right` then cycles the matches.
+Banner: `q` / `Esc` quit (or go back to the menu), `Ctrl+C` quit.
+If the text doesn't fit, it is split into lines and smaller fonts are used.
+
+## Tests
+```bash
+.venv/bin/pytest
+```
